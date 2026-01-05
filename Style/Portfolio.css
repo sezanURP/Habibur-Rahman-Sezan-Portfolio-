@@ -1,0 +1,41 @@
+* {margin: 0;
+  padding: 0;
+    box-sizing: border-box;
+}
+
+body { 
+    background-color: rgb(39, 94, 94);
+}
+
+.font-open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  
+}
+header {
+  background-color: #FFF8F3;
+ 
+}
+nav {
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+    border: 1px solid red;
+    display: flex;
+    justify-content: space-between;
+}
+.logo h2 {
+    font-size:45px;
+    font-weight: bolder;
+}
+.color-orenge {
+    color: #FF7A00;
+}
+nav .menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    text-decoration: none;
+    cursor: pointer;
+}
